@@ -1,0 +1,7 @@
+# **Daily check-out:**
+
+## Schrijf 3 dingen op die je vandaag hebt geleerd
+1. Ik heb geleerd dat pixels soort van kleine lichtpuntjes zijn op een scherm. En dat daarbij een groter fysiek scherm niet perse meer pixels heeft dan een kleiner scherm. Bijvoorbeeld telefoon en laptop, vaak heeft een iPhone meer pixels dan een laptop (Lenovo).
+2. Ik heb geleerd wat een media query doet, dat zorgt ervoor dat er dingen veranderen op je scherm afhankelijk vanaf welk scherm je de website bezoekt.
+3. Ik heb geleerd dat de benamingen van psuedo-classen belangrijk zijn om je website responsive te kunnen maken.
+
