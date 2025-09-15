@@ -2,14 +2,15 @@
 
 ## Op welke manieren kan je visuele hiërarchie aanbrengen in je ontwerp? Leg ze kort uit en voeg een bron toe.
 
-Je kunt visuele hiërarchie aanbrengen in je ontwerp door verschillende groottes, positioneringen, kleuren/contrasten en witruimtes te gebruiken. Met deze dingen kun je op je website goed aantonen wat belangrijk is en wat minder. Zo wordt et makkelijker voor een gebruiker om informatie af te lezen en handelingen efficiënt uit te voeren.
-https://designmodo.com/visual-hierarchy/
+_Je kunt visuele hiërarchie aanbrengen in je ontwerp door verschillende groottes, positioneringen, kleuren/contrasten en witruimtes te gebruiken. Met deze dingen kun je op je website goed aantonen wat belangrijk is en wat minder. Zo wordt et makkelijker voor een gebruiker om informatie af te lezen en handelingen efficiënt uit te voeren._
+_https://designmodo.com/visual-hierarchy/_
 
 ## Welke niveaus van visuele hiërarchie heb je geleerd?
 
-1. Belangrijke informatie
-2. Belangrijke details
-3. Achtergrondinformatie
+_1. Belangrijke informatie_
+_2. Belangrijke details_
+_3. Achtergrondinformatie_
 
 ## Wie is Joshua Porter eigenlijk? En wat bedoelt hij met zijn quote over visual hierarchy? voeg de bron over principles of User Interface Design toe)
+
 
